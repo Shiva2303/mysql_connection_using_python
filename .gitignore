@@ -1,0 +1,41 @@
+# -----------------------
+# PYTHON
+# -----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folders
+venv/
+.venv/
+
+# Environment variables file
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# -----------------------
+# VS CODE
+# -----------------------
+.vscode/
+
+# -----------------------
+# LOG FILES
+# -----------------------
+logs/*.log
+
+# -----------------------
+# OS Files
+# -----------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*.swp
